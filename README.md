@@ -51,7 +51,5 @@ Software Engineer | Big Data Master's Student
 
 GitHub: [Kevinsoto00](https://github.com/Kevinsoto00)
 
-## Language
 
-This repository includes documentation in both Spanish and English.
 
