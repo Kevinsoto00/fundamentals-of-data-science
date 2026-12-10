@@ -1,25 +1,25 @@
-# Fundamentals of Data Science
+# Fundamentos de la Ciencia de Datos
 
-## Project Overview
+## Descripción del proyecto
 
-This project contains 10 practical exercises developed for the Applied Data Science course at the International University of La Rioja (UNIR).
+Este proyecto reúne 10 ejercicios prácticos desarrollados para la asignatura Ciencia de Datos Aplicada de la Universidad Internacional de La Rioja (UNIR).
 
-The main objective is to demonstrate fundamental knowledge of data exploration, classification, analysis, and visualization, while understanding the applications of Big Data across different industries.
+El objetivo es demostrar conocimientos fundamentales sobre exploración, clasificación, análisis y visualización de datos, así como comprender las aplicaciones de Big Data en diferentes sectores.
 
-## Project Contents
+## Contenido del proyecto
 
-1. **Data Classification:** Structured, semi-structured, and unstructured data.
-2. **COVID-19 Data Analysis:** Exploration of a CSV dataset from Castilla y León, Spain.
-3. **Dataset Discovery:** Research using Google Dataset Search.
-4. **OpenML Analysis:** Exploration of the House Sales dataset.
-5. **Big Data Applications:** Identification of industrial sectors and their applications.
-6. **Smart Cities:** Analysis of Big Data implementations in Barcelona, Singapore, and London.
-7. **GDP Visualization:** Representation of Spain's economic growth using Microsoft Excel.
-8. **CSV to JSON Conversion:** Transformation of bibliographic information into JSON format.
-9. **Data Classification:** Identification of qualitative and quantitative data.
-10. **The 7 Vs of Big Data:** Application of Big Data concepts to a business scenario.
+1. **Clasificación de datos:** Datos estructurados, semiestructurados y no estructurados.
+2. **Análisis de datos COVID-19:** Exploración de un conjunto de datos CSV de Castilla y León.
+3. **Búsqueda de datasets:** Investigación de conjuntos de datos mediante Google Dataset Search.
+4. **Análisis con OpenML:** Exploración del dataset House Sales.
+5. **Aplicaciones de Big Data:** Identificación de sectores industriales y sus aplicaciones.
+6. **Smart Cities:** Análisis de implementaciones de Big Data en Barcelona, Singapur y Londres.
+7. **Visualización del PIB:** Representación de la evolución económica de España mediante Excel.
+8. **Conversión CSV a JSON:** Transformación de información bibliográfica a formato JSON.
+9. **Clasificación de variables:** Identificación de datos cualitativos y cuantitativos.
+10. **Las 7 V del Big Data:** Aplicación de los conceptos a un escenario empresarial.
 
-## Technologies and Tools
+## Tecnologías y herramientas
 
 - Microsoft Excel
 - CSV
@@ -27,27 +27,27 @@ The main objective is to demonstrate fundamental knowledge of data exploration, 
 - OpenML
 - Google Dataset Search
 - Big Data
-- Data Visualization
+- Visualización de datos
 
-## Repository Structure
+## Estructura del repositorio
 
-- `informe/`: Complete report containing all 10 exercises.
-- `evidencias/`: Screenshots and project evidence.
+- `informe/`: Documento completo con el desarrollo de los 10 ejercicios.
+- `evidencias/`: Capturas y evidencias del trabajo realizado.
 
-## Learning Objectives
+## Objetivos de aprendizaje
 
-- Understand different data structures and data types.
-- Explore public datasets.
-- Interpret statistical information.
-- Develop data visualizations.
-- Understand Big Data applications.
-- Identify data analysis opportunities across different industries.
+- Comprender diferentes estructuras y tipos de datos.
+- Explorar conjuntos de datos públicos.
+- Interpretar información estadística.
+- Desarrollar visualizaciones de datos.
+- Comprender las aplicaciones de Big Data.
+- Identificar oportunidades de análisis en diferentes sectores.
 
-## Author
+## Autor
 
 Kevin Soto
 
-Software Engineer | Big Data Master's Student
+Ingeniero en Software | Estudiante de Maestría en Big Data
 
 GitHub: [Kevinsoto00](https://github.com/Kevinsoto00)
 
